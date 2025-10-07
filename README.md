@@ -78,4 +78,4 @@ VIRY Brandon
 
 ## Licence
 
-Ce projet est développé à des fins éducatives.
+Ce projet est développé à des fins de teste de ZED

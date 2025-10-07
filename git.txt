@@ -1,0 +1,30 @@
+====================================
+Configuration Git - Projet Morpion
+====================================
+
+Commandes à exécuter dans l'ordre :
+
+1. Initialiser le dépôt Git (si pas déjà fait)
+   git init
+
+2. Configurer la branche principale
+   git branch -M master
+
+3. Ajouter tous les fichiers
+   git add .
+
+4. Créer le commit initial
+   git commit -m "Initial commit: Jeu de Morpion en Rust
+
+- Implementation complete du jeu de morpion en terminal
+- Interface utilisateur coloree avec crossterm
+- Support de multiples schemas de controle (fleches, WASD, HJKL)
+- Detection automatique des victoires et matchs nuls
+- Code documente et structure de maniere professionnelle
+- Documentation complete avec README.md"
+
+5. Ajouter le dépôt distant
+   git remote add origin https://github.com/brandonviry/morpion-tui.git
+
+6. Pousser vers GitHub
+   git push -u origin master
